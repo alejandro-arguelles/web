@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,6 +8,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Alejandro Argüelles — Home</title>
 
+  <meta name="description"
+    content="Alejandro Argüelles — PhD student at Criteo AI Lab and Inria. Multi-Agent Reinforcement Learning, Game Theory and Optimization.">
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,13 +18,12 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap"
     rel="stylesheet">
 
-  <!-- CSS principal -->
+  <!-- Main CSS -->
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/includes.js" defer></script>
 
-  <!-- Estilos para layout del hero + grafo 4D -->
+  <!-- Hero layout -->
   <style>
-    /* Hero principal: texto + (foto + grafo) */
     .hero {
       display: flex;
       justify-content: space-between;
@@ -33,7 +36,6 @@
       max-width: 640px;
     }
 
-    /* Foto + grafo en fila */
     .hero-right {
       display: flex;
       flex-direction: row;
@@ -41,7 +43,6 @@
       gap: 2rem;
     }
 
-    /* Contenedor del dodecaedro 4D (sin fondo, sólo tamaño) */
     #poly4d-container {
       width: 260px;
       aspect-ratio: 1 / 1;
@@ -72,134 +73,265 @@
   <div data-include="components/header.html"></div>
 
   <div class="wrap">
-    <!-- Hero con texto + foto + grafo 4D -->
+
+    <!-- Hero -->
     <header class="hero">
       <div class="hero-text">
+
         <div class="name">Alejandro ARGÜELLES</div>
+
         <p class="intro">
-          I am currently doing a <strong class="hi">Research Internship</strong> at <strong class="hi">Criteo</strong>
-          and <strong class="hi">Inria (Thoth Team)</strong> under the supervision of <strong>Pierre Gaillard</strong>,
-          <strong><a href="https://polaris.imag.fr/panayotis.mertikopoulos/" target="_blank"
-              style="text-decoration: none; color: inherit;">Panayotis Mertikopoulos</a></strong> and <strong>Thibaud
-            Rahier</strong>. Previously, I was a student in the <strong class="hi">MVA</strong> program at <strong
-            class="hi">ENS Paris-Saclay</strong>. My main interests include <strong>Reinforcement Learning</strong>,
-          <strong>Game Theory</strong> and <strong>Optimization</strong>.
+          I am a <strong class="hi">PhD student</strong> at
+          <strong class="hi">Criteo AI Lab (CAIL)</strong> and
+          <strong class="hi">Inria (GHOST and SIERRA teams)</strong>,
+          working on <strong>Coopetitive Multi-Agent Reinforcement Learning</strong>.
+          Previously, I completed the <strong class="hi">MVA</strong>
+          master's program at <strong class="hi">ENS Paris-Saclay</strong>
+          and a research internship at Criteo and Inria.
+          My main research interests are
+          <strong>Multi-Agent Reinforcement Learning</strong>,
+          <strong>Game Theory</strong> and
+          <strong>Optimization</strong>.
         </p>
 
         <div class="contacts">
-          <span>Email — <a href="mailto:alejandro.ar.tj@gmail.com">alejandro.ar.tj@gmail.com</a></span>
-          <span>LinkedIn — <a href="https://www.linkedin.com/in/alejandroarguelless/">/in/alejandroarguelless</a></span>
-          <span>Mobile — <a href="tel:+33766209165">+33 07 66 20 91 65</a></span>
+          <span>
+            Email —
+            <a href="mailto:alejandro.ar.tj@gmail.com">
+              alejandro.ar.tj@gmail.com
+            </a>
+          </span>
+
+          <span>
+            LinkedIn —
+            <a href="https://www.linkedin.com/in/alejandroarguelless/">
+              /in/alejandroarguelless
+            </a>
+          </span>
+
+          <span>
+            Mobile —
+            <a href="tel:+33766209165">
+              +33 7 66 20 91 65
+            </a>
+          </span>
         </div>
+
       </div>
 
       <div class="hero-right">
+
         <div class="avatar">
-          <img src="media/cara/cara.png" alt="Profile photo of Alejandro">
+          <img
+            src="media/cara/cara.png"
+            alt="Profile photo of Alejandro">
         </div>
 
-        <!-- Grafo 4D (dodecaedro doble) -->
+        <!-- 4D polytope -->
         <div id="poly4d-container"></div>
+
       </div>
     </header>
 
     <div class="two-cols">
+
+      <!-- Experience -->
       <section id="experience">
         <h2>Experience</h2>
 
         <div class="item">
-          <div class="role">Research Intern
-            <span class="place">Criteo & Inria (Thoth team), Apr 26 – Present</span>
+          <div class="role">
+            PhD Student
+            <span class="place">
+              Criteo AI Lab &amp; Inria, Nov 2026 – Present
+            </span>
           </div>
+
           <div class="meta">
-            <span class="pill">Multi-Agent RL & Game Theory</span>
-            <span class="pill">Theoretical Analysis of Asynchronous/Delayed Rewards</span>
-            <span class="pill">LLM Post-Training (RLHF, RLAIF, GRPO)</span>
-            <span class="pill">Supervised by P. Mertikopoulous, P. Gaillard & T. Rahier</span>
+            <span class="pill">Coopetitive Multi-Agent RL</span>
+            <span class="pill">Game Theory</span>
+            <span class="pill">GHOST &amp; SIERRA Teams</span>
+            <span class="pill">CIFRE PhD</span>
           </div>
         </div>
 
         <div class="item">
-          <div class="role">Lead of Deep Learning Estimation — Driverless FS
-            <span class="place">TLS’e Racing, 24/25</span>
+          <div class="role">
+            Research Intern
+            <span class="place">
+              Criteo &amp; Inria (Thoth team), Apr – Oct 2026
+            </span>
           </div>
+
           <div class="meta">
-            <span class="pill">Autonomous driving</span>
-            <span class="pill">EKF & Deep Learning Estimation</span>
+            <span class="pill">Multi-Agent RL &amp; Game Theory</span>
+
+            <span class="pill">
+              Theoretical Analysis of Asynchronous/Delayed Feedback
+            </span>
+
+            <span class="pill">
+              LLM Post-Training (RLHF, RLAIF, GRPO)
+            </span>
+
+            <span class="pill">
+              Supervised by P. Mertikopoulos, P. Gaillard &amp; T. Rahier
+            </span>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            Deep Learning Estimation Lead — Driverless FS
+            <span class="place">
+              TLS’e Racing, 2024 – 2025
+            </span>
+          </div>
+
+          <div class="meta">
+            <span class="pill">Autonomous Driving</span>
+            <span class="pill">EKF &amp; Deep Learning Estimation</span>
             <span class="pill">Sensor Fusion (IMU/GPS/LiDAR)</span>
-            <span class="pill">Scrum & Integration</span>
+            <span class="pill">Scrum &amp; Integration</span>
           </div>
         </div>
 
         <div class="item">
-          <div class="role">Automatic Code Refactoring with AI — Intern
-            <span class="place">Infotel Consulting, Mar–Aug 25</span>
+          <div class="role">
+            Automatic Code Refactoring with AI — Intern
+            <span class="place">
+              Infotel Consulting, Mar – Aug 2025
+            </span>
           </div>
+
           <div class="meta">
             <span class="pill">VS Code Extension</span>
-            <span class="pill">LoRA Fine tuning • RAG • Multi-Agent</span>
-            <span class="pill">Improved Paper: F1 ↑ 0.53 → 0.58 (God Class Detection)</span>
+            <span class="pill">LoRA Fine-Tuning · RAG · Multi-Agent Systems</span>
+
+            <span class="pill">
+              God Class Detection: F1-score improved from 0.53 to 0.58
+            </span>
           </div>
         </div>
 
         <div class="item">
-          <div class="role">Student Consultant
-            <span class="place">Upsilon Student Tech Consulting, 2023</span>
+          <div class="role">
+            Student Consultant
+            <span class="place">
+              Upsilon Student Tech Consulting, 2023
+            </span>
           </div>
+
           <div class="meta">
             <span class="pill">Communication Strategy</span>
             <span class="pill">Design</span>
           </div>
         </div>
+
       </section>
 
+      <!-- Education -->
       <section id="education">
         <h2>Education</h2>
 
         <div class="item">
-          <div class="role">Master — MVA Mathematics, Vision & Learning
-            <span class="place">ENS Paris-Saclay, Sep 25 – Apr 26</span>
+          <div class="role">
+            PhD — Coopetitive Multi-Agent Reinforcement Learning
+            <span class="place">
+              Université Grenoble Alpes, 2026 – Present
+            </span>
           </div>
         </div>
 
         <div class="item">
-          <div class="role">Master — Mathematics & Computer Science for AI
-            <span class="place">Toulouse University, Sep 24 – Mar 25</span>
+          <div class="role">
+            MSc — Mathematics, Vision &amp; Learning (MVA)
+            <span class="place">
+              ENS Paris-Saclay, 2025 – 2026
+            </span>
           </div>
-          <p class="hi">1st of the promotion (1/9)</p>
         </div>
 
         <div class="item">
-          <div class="role">Degree — Pure Mathematics
-            <span class="place">Toulouse University, 2020 – 2023</span>
+          <div class="role">
+            MSc (M1) — Mathematics &amp; Computer Science for AI
+            <span class="place">
+              University of Toulouse, 2024 – 2025
+            </span>
           </div>
-          <p class="hi">1st of the promotion (1/93) in the first year</p>
+
+          <p class="hi">Ranked 1st in the cohort</p>
         </div>
+
+        <div class="item">
+          <div class="role">
+            BSc — Pure Mathematics
+            <span class="place">
+              University of Toulouse, 2020 – 2023
+            </span>
+          </div>
+
+          <p class="hi">Ranked 1st out of 93 students in the first year</p>
+        </div>
+
       </section>
     </div>
 
+    <!-- Awards and other interests -->
     <section id="awards">
-      <h2>Awards & Others</h2>
+      <h2>Awards &amp; Other Interests</h2>
+
       <ul class="clean">
-        <li><strong>ANITI Scholarship:</strong> Awarded by the Institute of Natural and Artificial Intelligence in
-          Toulouse for the master’s degree.</li>
-        <li><strong>AVENIR Scholarship:</strong> Dialogue Association (2020), granted to only six students in Spain per
-          year.</li>
-        <li><span class="hi"><strong>Finalist:</strong> 56th Spanish Mathematical Olympiad (2020, Phase I).</span></li>
-        <li><strong>Complementary Interests:</strong> Cybersecurity, Cryptography, Neuroscience.</li>
-        <li><strong>Hobbies:</strong> Filmmaking, Painting, Photography, Pole Vaulting.</li>
-        <li><strong>Languages:</strong> English C1, French C1, Spanish (Native).</li>
+
+        <li>
+          <strong>ANITI Scholarship:</strong>
+          Awarded by the Artificial and Natural Intelligence Toulouse
+          Institute for my master's studies.
+        </li>
+
+        <li>
+          <strong>AVENIR Scholarship:</strong>
+          Dialogue Association (2020), awarded to six students
+          in Spain per year.
+        </li>
+
+        <li>
+          <span class="hi">
+            <strong>Finalist:</strong>
+            56th Spanish Mathematical Olympiad (2020, Phase I).
+          </span>
+        </li>
+
+        <li>
+          <strong>Other Interests:</strong>
+          Cybersecurity, Cryptography, Neuroscience.
+        </li>
+
+        <li>
+          <strong>Hobbies:</strong>
+          Filmmaking, Painting, Photography, Pole Vaulting.
+        </li>
+
+        <li>
+          <strong>Languages:</strong>
+          English (C1), French (C1), Spanish (Native).
+        </li>
+
       </ul>
     </section>
+
   </div>
 
   <div data-include="components/footer.html"></div>
 
-  <!-- Three.js + dodecaedro 4D (sin fondo, controla ratón global) -->
+  <!-- Three.js -->
   <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+
+  <!-- Interactive 4D polytope -->
   <script>
     (function () {
       const container = document.getElementById("poly4d-container");
+
       if (!container || typeof THREE === "undefined") return;
 
       function getSize() {
@@ -211,24 +343,42 @@
       const { w, h } = getSize();
 
       const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 200);
+
+      const camera = new THREE.PerspectiveCamera(
+        45,
+        w / h,
+        0.1,
+        200
+      );
+
       camera.position.set(0, 0, 8);
 
-      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      const renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        alpha: true
+      });
+
+      renderer.setPixelRatio(
+        Math.min(window.devicePixelRatio, 2)
+      );
+
       renderer.setSize(w, h);
-      renderer.setClearColor(0x000000, 0); // transparente
+      renderer.setClearColor(0x000000, 0);
+
       container.appendChild(renderer.domElement);
 
       const light = new THREE.PointLight(0xffffff, 0.9);
+
       light.position.set(5, 5, 10);
+
       scene.add(light);
       scene.add(new THREE.AmbientLight(0xffffff, 0.3));
 
       const polyGroup = new THREE.Group();
       scene.add(polyGroup);
 
-      // ===== DODECAEDRO 3D BASE =====
+      // ===== BASE 3D DODECAHEDRON =====
+
       const phi = (1 + Math.sqrt(5)) / 2;
       const baseVerts3 = [];
       const signs = [-1, 1];
@@ -236,19 +386,35 @@
       for (let sx of signs)
         for (let sy of signs)
           for (let sz of signs)
-            baseVerts3.push({ x: sx, y: sy, z: sz });
+            baseVerts3.push({
+              x: sx,
+              y: sy,
+              z: sz
+            });
 
       for (let s1 of signs)
         for (let s2 of signs)
-          baseVerts3.push({ x: 0, y: s1 / phi, z: s2 * phi });
+          baseVerts3.push({
+            x: 0,
+            y: s1 / phi,
+            z: s2 * phi
+          });
 
       for (let s1 of signs)
         for (let s2 of signs)
-          baseVerts3.push({ x: s1 / phi, y: s2 * phi, z: 0 });
+          baseVerts3.push({
+            x: s1 / phi,
+            y: s2 * phi,
+            z: 0
+          });
 
       for (let s1 of signs)
         for (let s2 of signs)
-          baseVerts3.push({ x: s1 * phi, y: 0, z: s2 / phi });
+          baseVerts3.push({
+            x: s1 * phi,
+            y: 0,
+            z: s2 / phi
+          });
 
       const dodecaEdgesBase = [
         [0, 8], [0, 12], [0, 16],
@@ -264,7 +430,8 @@
         [16, 17], [18, 19]
       ];
 
-      // ===== VÉRTICES 4D: INTERIOR + EXTERIOR =====
+      // ===== 4D VERTICES =====
+
       const vertices4D = [];
       const innerScale = 0.7;
       const outerScale = 1.0;
@@ -278,6 +445,7 @@
           w: -H
         });
       }
+
       for (let v of baseVerts3) {
         vertices4D.push({
           x: v.x * outerScale,
@@ -288,36 +456,62 @@
       }
 
       const edges = [];
+
       for (let [i, j] of dodecaEdgesBase) {
         edges.push({ i, j });
-        edges.push({ i: i + 20, j: j + 20 });
+
+        edges.push({
+          i: i + 20,
+          j: j + 20
+        });
       }
+
       for (let i = 0; i < baseVerts3.length; i++) {
-        edges.push({ i, j: i + 20 });
+        edges.push({
+          i,
+          j: i + 20
+        });
       }
 
-      // ===== ROTACIÓN 4D + PROYECCIÓN =====
-      function rotate4D(v, axw, ayw, azw) {
-        let x = v.x, y = v.y, z = v.z, w = v.w;
+      // ===== 4D ROTATION AND PROJECTION =====
 
-        let c = Math.cos(axw), s = Math.sin(axw);
+      function rotate4D(v, axw, ayw, azw) {
+        let x = v.x;
+        let y = v.y;
+        let z = v.z;
+        let w = v.w;
+
+        let c = Math.cos(axw);
+        let s = Math.sin(axw);
+
         let x1 = x * c - w * s;
         let w1 = x * s + w * c;
 
-        c = Math.cos(ayw); s = Math.sin(ayw);
+        c = Math.cos(ayw);
+        s = Math.sin(ayw);
+
         let y1 = y * c - w1 * s;
         let w2 = y * s + w1 * c;
 
-        c = Math.cos(azw); s = Math.sin(azw);
+        c = Math.cos(azw);
+        s = Math.sin(azw);
+
         let z1 = z * c - w2 * s;
         let w3 = z * s + w2 * c;
 
-        return { x: x1, y: y1, z: z1, w: w3 };
+        return {
+          x: x1,
+          y: y1,
+          z: z1,
+          w: w3
+        };
       }
 
       const perspStrength = 0.25;
+
       function project4Dto3D(v4) {
         const factor = 1 / (1 + perspStrength * v4.w);
+
         return new THREE.Vector3(
           v4.x * factor,
           v4.y * factor,
@@ -325,16 +519,25 @@
         );
       }
 
-      // ===== GEOMETRÍA DE LÍNEAS CON COLORES =====
+      // ===== LINE GEOMETRY AND COLORS =====
+
       const edgeCount = edges.length;
-      const positionsArray = new Float32Array(edgeCount * 2 * 3);
-      const colorsArray = new Float32Array(edgeCount * 2 * 3);
+
+      const positionsArray = new Float32Array(
+        edgeCount * 2 * 3
+      );
+
+      const colorsArray = new Float32Array(
+        edgeCount * 2 * 3
+      );
 
       const geometry = new THREE.BufferGeometry();
+
       geometry.setAttribute(
         "position",
         new THREE.BufferAttribute(positionsArray, 3)
       );
+
       geometry.setAttribute(
         "color",
         new THREE.BufferAttribute(colorsArray, 3)
@@ -345,55 +548,80 @@
         linewidth: 1
       });
 
-      const lines = new THREE.LineSegments(geometry, lineMaterial);
+      const lines = new THREE.LineSegments(
+        geometry,
+        lineMaterial
+      );
+
+      lines.frustumCulled = false;
+
       polyGroup.add(lines);
 
-      const innerColor = new THREE.Color("#5b3f9e"); // morado menos oscuro
-      const outerColor = new THREE.Color("#c4b5fd"); // morado claro / accent
+      const innerColor = new THREE.Color("#5b3f9e");
+      const outerColor = new THREE.Color("#c4b5fd");
 
-      // Orientación inicial: bonito tilt 3D, sin deformación 4D
-      let axw = 0, ayw = 0, azw = 0;
-      let rotX = 3, rotY = 0.1;
-      let lastX = null, lastY = null;
+      // Initial orientation
+
+      let axw = 0;
+      let ayw = 0;
+      let azw = 0;
+
+      let rotX = 3;
+      let rotY = 0.1;
+
+      let lastX = null;
+      let lastY = null;
 
       function updateGeometry() {
         const proj3 = [];
         const ws = [];
 
-        // Rotar en 4D, guardar w y proyectar a 3D
         let wMin = Infinity;
         let wMax = -Infinity;
 
         for (let i = 0; i < vertices4D.length; i++) {
-          const r = rotate4D(vertices4D[i], axw, ayw, azw);
+          const r = rotate4D(
+            vertices4D[i],
+            axw,
+            ayw,
+            azw
+          );
+
           ws[i] = r.w;
+
           if (r.w < wMin) wMin = r.w;
           if (r.w > wMax) wMax = r.w;
+
           proj3[i] = project4Dto3D(r);
         }
 
         const wRange = (wMax - wMin) || 1.0;
 
-        // Color dinámico por vértice según w: inner ↔ outer
         const vertexColors = [];
-        for (let i = 0; i < vertices4D.length; i++) {
-          const t = 1 - (ws[i] - wMin) / wRange; // 0 exterior, 1 interior
 
-          const col = innerColor.clone().lerp(outerColor, t);
+        for (let i = 0; i < vertices4D.length; i++) {
+          const t = 1 - (ws[i] - wMin) / wRange;
+
+          const col = innerColor
+            .clone()
+            .lerp(outerColor, t);
+
           vertexColors[i] = col;
         }
 
-        // Posiciones + colores de cada arista
         let pi = 0;
         let ci = 0;
+
         for (let e = 0; e < edges.length; e++) {
           const { i, j } = edges[e];
+
           const pa = proj3[i];
           const pb = proj3[j];
 
           positionsArray[pi++] = pa.x;
           positionsArray[pi++] = pa.y;
           positionsArray[pi++] = pa.z;
+
           positionsArray[pi++] = pb.x;
           positionsArray[pi++] = pb.y;
           positionsArray[pi++] = pb.z;
@@ -404,6 +632,7 @@
           colorsArray[ci++] = ca.r;
           colorsArray[ci++] = ca.g;
           colorsArray[ci++] = ca.b;
+
           colorsArray[ci++] = cb.r;
           colorsArray[ci++] = cb.g;
           colorsArray[ci++] = cb.b;
@@ -413,7 +642,8 @@
         geometry.attributes.color.needsUpdate = true;
       }
 
-      // ===== INTERACCIÓN GLOBAL (ratón en toda la página) =====
+      // ===== GLOBAL MOUSE INTERACTION =====
+
       window.addEventListener("mousemove", e => {
         const x = e.clientX;
         const y = e.clientY;
@@ -423,8 +653,10 @@
           lastY = y;
           return;
         }
+
         const dx = x - lastX;
         const dy = y - lastY;
+
         lastX = x;
         lastY = y;
 
@@ -438,28 +670,41 @@
 
       window.addEventListener("wheel", e => {
         camera.position.z += e.deltaY * 0.003;
-        camera.position.z = Math.max(4, Math.min(18, camera.position.z));
+
+        camera.position.z = Math.max(
+          4,
+          Math.min(18, camera.position.z)
+        );
       });
 
       window.addEventListener("resize", () => {
         const { w, h } = getSize();
+
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
+
         renderer.setSize(w, h);
       });
 
+      // ===== RENDER LOOP =====
+
       function animate() {
         requestAnimationFrame(animate);
+
         polyGroup.rotation.x = rotX;
         polyGroup.rotation.y = rotY;
+
         updateGeometry();
+
         renderer.render(scene, camera);
       }
 
       updateGeometry();
       animate();
+
     })();
   </script>
+
 </body>
 
 </html>
